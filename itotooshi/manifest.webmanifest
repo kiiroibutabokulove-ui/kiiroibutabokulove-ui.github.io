@@ -1,0 +1,16 @@
+{
+  "name": "糸通し",
+  "short_name": "糸通し",
+  "description": "押すと糸が上がる、離すと下がる。針の穴に糸を通し続けるワンボタンゲーム。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17190f",
+  "theme_color": "#17190f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
