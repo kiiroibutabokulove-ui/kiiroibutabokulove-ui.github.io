@@ -1,6 +1,6 @@
 const PREFIX = 'kondate-home-'
-const CACHE = PREFIX + '757e4379830a'
-const ASSETS = ["./","./assets/index-CstMixbB.css","./assets/index-TYiyAQhg.js","./manifest.webmanifest","./favicon.svg","./icon-192.png","./icon-512.png"]
+const CACHE = PREFIX + 'f42ab4f9da60'
+const ASSETS = ["./","./assets/index-3qEqU-Tq.css","./assets/index-DngLDYpB.js","./manifest.webmanifest","./favicon.svg","./icon-192.png","./icon-512.png"]
 
 const save = () => caches.open(CACHE).then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
 
